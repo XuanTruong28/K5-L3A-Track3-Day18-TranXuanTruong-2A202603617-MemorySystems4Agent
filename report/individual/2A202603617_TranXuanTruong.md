@@ -5,7 +5,7 @@
 - Họ và tên: Trần Xuân Trường.
 - MSSV: 2A202603617.
 - Repository: <https://github.com/XuanTruong28/K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent>.
-- Commit code đã kiểm chứng: `57640f0bbd2ee4bedc29fdbaf7b1ddcf83b29941`.
+- Commit code đã kiểm chứng: `9dfc98954f132600d77e2a125a62e719fd1c1035`.
 - Môi trường: Windows 11, Python 3.14.6; pytest 8.4.2, python-dotenv 1.0.1, tabulate 0.9.0.
 - Ngày kiểm chứng: 02/12/2026.
 
@@ -107,12 +107,12 @@ Recall theo chuỗi vẫn có thể cho điểm cao khi response chứa cả fac
 
 | Chế độ | Recall | Quality | Prompt ước lượng | Input/output token endpoint | Thời gian request |
 |---|---:|---:|---:|---|---:|
-| offline/Baseline | 0 | 0 | 416 | Không gọi provider | 0.0037 s |
+| offline/Baseline | 0 | 0 | 416 | Không gọi provider | 0.0049 s |
 | offline/Advanced | 1 | 5 | 610 | Không gọi provider | 0.0262 s |
-| live/Baseline | 0 | 0 | 608 | 918 / 217 | 6.0633 s |
-| live/Advanced | 1 | 5 | 1254 | 1417 / 140 | 6.1757 s |
+| live/Baseline | 0 | 0 | 608 | 918 / 217 | 6.3951 s |
+| live/Advanced | 1 | 5 | 1254 | 1417 / 140 | 6.2491 s |
 
-Trace tại [live-benchmark.json](../../lab/results/live-benchmark.json), stdout tại [live-benchmark.txt](../../lab/results/live-benchmark.txt), phiên bản/hash tại [live-runtime.json](../../lab/results/live-runtime.json), cách chạy tại [live-reproduction.md](../../lab/results/live-reproduction.md). Trace live, các test và benchmark core được kiểm chứng trên code commit `57640f0`. Bộ demo live không thay thế hai suite offline bắt buộc. Test routing dùng model giả được tách riêng trong [pytest-live-wiring.txt](../../lab/results/pytest-live-wiring.txt).
+Trace tại [live-benchmark.json](../../lab/results/live-benchmark.json), stdout tại [live-benchmark.txt](../../lab/results/live-benchmark.txt), phiên bản/hash tại [live-runtime.json](../../lab/results/live-runtime.json), cách chạy tại [live-reproduction.md](../../lab/results/live-reproduction.md). Trace live, các test và benchmark core được kiểm chứng trên code commit `9dfc989`. Bộ demo live không thay thế hai suite offline bắt buộc. Test routing dùng model giả được tách riêng trong [pytest-live-wiring.txt](../../lab/results/pytest-live-wiring.txt).
 
 Phí hosted API của lần chạy local là 0 USD; tiền điện, CPU/RAM và khấu hao chưa được đo. Thời gian chỉ cộng request, không gồm tải/khởi động model và có ảnh hưởng cache. Nếu đổi sang cloud, cần tính phí theo usage thực tế và giá provider, đồng thời bảo vệ dữ liệu/key. Model nhỏ vẫn có thể hiểu sai đại từ, hallucinate hoặc nhầm fact cũ trong summary.
 
@@ -138,7 +138,7 @@ Các điểm tự đánh giá căn cứ vào bằng chứng trong phạm vi đã
 
 ## AI, tài liệu tham khảo và khó khăn
 
-**Người thực hiện và chịu trách nhiệm bài nộp: Trần Xuân Trường — MSSV 2A202603617.** Công cụ hỗ trợ: OpenAI Codex. Phạm vi hỗ trợ gồm đọc và phân tích hướng dẫn, giải thích yêu cầu, tạo/chỉnh sửa code và test, hỗ trợ chạy kiểm chứng và biên tập báo cáo. Các kết quả được đối chiếu bằng test, benchmark, hồ sơ lưu trên đĩa và log thực tế. Học viên chịu trách nhiệm kiểm tra, hiểu và giải thích nội dung bài nộp.
+Công cụ hỗ trợ: OpenAI Codex. Phạm vi hỗ trợ gồm đọc và phân tích hướng dẫn, giải thích yêu cầu, chỉnh sửa code và test, hỗ trợ chạy kiểm chứng và biên tập báo cáo. Các kết quả được đối chiếu bằng test, benchmark, hồ sơ lưu trên đĩa và log thực tế và bản thân em chịu trách nhiệm kiểm tra, nắm rõ luồng vận hành cũng như đảm bảo tính đúng đắn của bài làm.
 
 Tài liệu tham khảo: [README](../../README.md), [student guide](../../docs/student_guide.md), [contracts](../../docs/contracts.md), [RUBRIC](../../docs/RUBRIC.md), [SUBMISSION](../../docs/SUBMISSION.md) và [tài liệu ví dụ live](../../docs/references/examples/README.md). Helper tiếng Việt, provider, dữ liệu và test cố định của đề được giữ nguyên.
 
