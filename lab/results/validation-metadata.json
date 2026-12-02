@@ -168,11 +168,11 @@
     "lab/results/pytest-regressions.txt": "73a1c37d18290a4ee6cde9e5331947782f68de9f7b24444240482261c5c76fb7",
     "lab/results/pytest-smoke.txt": "1503af45670b9b29692363c45db0d9974a26cb10e9d4c57600c3f099f6ebb694",
     "lab/results/pytest-student.txt": "5b2831cea935c5820c22a6e7f8c407884c16abd333667dcef3e5d8f075203788",
-    "report/individual/2A202603617_TranXuanTruong.md": "14c308ff19b9ce26b89d3f4c12dfd34788bbf204311022c790495b4160076dc5"
+    "report/individual/2A202603617_TranXuanTruong.md": "efeaa91590ec6b515a3fa22ea62a9e855374a788844fc984df3ff5032e9ef365"
   },
   "personal_report": {
     "path": "report/individual/2A202603617_TranXuanTruong.md",
-    "sha256": "14c308ff19b9ce26b89d3f4c12dfd34788bbf204311022c790495b4160076dc5",
+    "sha256": "efeaa91590ec6b515a3fa22ea62a9e855374a788844fc984df3ff5032e9ef365",
     "matches_original_six_sections": true,
     "local_links_valid": true,
     "code_commit": "57640f0bbd2ee4bedc29fdbaf7b1ddcf83b29941"

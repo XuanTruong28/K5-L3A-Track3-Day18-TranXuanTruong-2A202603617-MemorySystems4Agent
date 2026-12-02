@@ -5,7 +5,7 @@
 - Họ và tên: Trần Xuân Trường.
 - MSSV: 2A202603617.
 - Repository: <https://github.com/XuanTruong28/K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent>.
-- Commit code đã kiểm chứng: `9dfc98954f132600d77e2a125a62e719fd1c1035`.
+- Commit code đã kiểm chứng: `57640f0bbd2ee4bedc29fdbaf7b1ddcf83b29941`.
 - Môi trường: Windows 11, Python 3.14.6; pytest 8.4.2, python-dotenv 1.0.1, tabulate 0.9.0.
 - Ngày kiểm chứng: 02/12/2026.
 
@@ -107,12 +107,12 @@ Recall theo chuỗi vẫn có thể cho điểm cao khi response chứa cả fac
 
 | Chế độ | Recall | Quality | Prompt ước lượng | Input/output token endpoint | Thời gian request |
 |---|---:|---:|---:|---|---:|
-| offline/Baseline | 0 | 0 | 416 | Không gọi provider | 0.0049 s |
+| offline/Baseline | 0 | 0 | 416 | Không gọi provider | 0.0037 s |
 | offline/Advanced | 1 | 5 | 610 | Không gọi provider | 0.0262 s |
-| live/Baseline | 0 | 0 | 608 | 918 / 217 | 6.3951 s |
-| live/Advanced | 1 | 5 | 1254 | 1417 / 140 | 6.2491 s |
+| live/Baseline | 0 | 0 | 608 | 918 / 217 | 6.0633 s |
+| live/Advanced | 1 | 5 | 1254 | 1417 / 140 | 6.1757 s |
 
-Trace tại [live-benchmark.json](../../lab/results/live-benchmark.json), stdout tại [live-benchmark.txt](../../lab/results/live-benchmark.txt), phiên bản/hash tại [live-runtime.json](../../lab/results/live-runtime.json), cách chạy tại [live-reproduction.md](../../lab/results/live-reproduction.md). Trace live, các test và benchmark core được kiểm chứng trên code commit `9dfc989`. Bộ demo live không thay thế hai suite offline bắt buộc. Test routing dùng model giả được tách riêng trong [pytest-live-wiring.txt](../../lab/results/pytest-live-wiring.txt).
+Trace tại [live-benchmark.json](../../lab/results/live-benchmark.json), stdout tại [live-benchmark.txt](../../lab/results/live-benchmark.txt), phiên bản/hash tại [live-runtime.json](../../lab/results/live-runtime.json), cách chạy tại [live-reproduction.md](../../lab/results/live-reproduction.md). Trace live, các test và benchmark core được kiểm chứng trên code commit `57640f0`. Bộ demo live không thay thế hai suite offline bắt buộc. Test routing dùng model giả được tách riêng trong [pytest-live-wiring.txt](../../lab/results/pytest-live-wiring.txt).
 
 Phí hosted API của lần chạy local là 0 USD; tiền điện, CPU/RAM và khấu hao chưa được đo. Thời gian chỉ cộng request, không gồm tải/khởi động model và có ảnh hưởng cache. Nếu đổi sang cloud, cần tính phí theo usage thực tế và giá provider, đồng thời bảo vệ dữ liệu/key. Model nhỏ vẫn có thể hiểu sai đại từ, hallucinate hoặc nhầm fact cũ trong summary.
 
