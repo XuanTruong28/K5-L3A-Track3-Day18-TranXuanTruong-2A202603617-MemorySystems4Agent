@@ -135,8 +135,8 @@
     ],
     "server_stopped_after_validation": true
   },
-  "personal_report_excluded_from_this_push": true,
-  "scope": "Implementation, tests and execution evidence only. Personal report will be uploaded separately by the student.",
+  "personal_report_excluded_from_this_push": false,
+  "scope": "Implementation, tests, execution evidence and completed personal report.",
   "historical_support_logs": [
     "live-initial.json",
     "live-initial.txt",
@@ -167,6 +167,14 @@
     "lab/results/pytest-live-wiring.txt": "66b256a296ae9449529860608488027ee6168d37117892308f0f785b00c0a5c3",
     "lab/results/pytest-regressions.txt": "73a1c37d18290a4ee6cde9e5331947782f68de9f7b24444240482261c5c76fb7",
     "lab/results/pytest-smoke.txt": "1503af45670b9b29692363c45db0d9974a26cb10e9d4c57600c3f099f6ebb694",
-    "lab/results/pytest-student.txt": "5b2831cea935c5820c22a6e7f8c407884c16abd333667dcef3e5d8f075203788"
+    "lab/results/pytest-student.txt": "5b2831cea935c5820c22a6e7f8c407884c16abd333667dcef3e5d8f075203788",
+    "report/individual/2A202603617_TranXuanTruong.md": "873532b4592525ee4ff6b7976c49d47a2845fd4c295b30bd13358a52890d6c63"
+  },
+  "personal_report": {
+    "path": "report/individual/2A202603617_TranXuanTruong.md",
+    "sha256": "873532b4592525ee4ff6b7976c49d47a2845fd4c295b30bd13358a52890d6c63",
+    "matches_original_six_sections": true,
+    "local_links_valid": true,
+    "code_commit": "57640f0bbd2ee4bedc29fdbaf7b1ddcf83b29941"
   }
 }
