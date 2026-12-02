@@ -1,0 +1,35 @@
+offline/Baseline: turn 1 completed
+offline/Baseline: turn 2 completed
+offline/Baseline: turn 3 completed
+offline/Baseline: turn 4 completed
+offline/Baseline: turn 5 completed
+offline/Baseline: turn 6 completed
+offline/Advanced: turn 1 completed
+offline/Advanced: turn 2 completed
+offline/Advanced: turn 3 completed
+offline/Advanced: turn 4 completed
+offline/Advanced: turn 5 completed
+offline/Advanced: turn 6 completed
+live/Baseline: turn 1 completed
+live/Baseline: turn 2 completed
+live/Baseline: turn 3 completed
+live/Baseline: turn 4 completed
+live/Baseline: turn 5 completed
+live/Baseline: turn 6 completed
+live/Advanced: turn 1 completed
+live/Advanced: turn 2 completed
+live/Advanced: turn 3 completed
+live/Advanced: turn 4 completed
+live/Advanced: turn 5 completed
+live/Advanced: turn 6 completed
+Synthetic offline/live comparison (not the two mandatory offline suites)
+| Agent            |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|------------------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| offline/Baseline |                 332 |                       416 |                 0.0000 |             0.0000 |                       0 |             0 |
+| offline/Advanced |                 340 |                       610 |                 1.0000 |             5.0000 |                     148 |             2 |
+| live/Baseline    |                 483 |                       608 |                 0.0000 |             0.0000 |                       0 |             0 |
+| live/Advanced    |                 380 |                      1009 |                 0.5000 |             2.5000 |                     148 |             2 |
+offline/Baseline provider_usage= {'input_tokens': 0, 'output_tokens': 0, 'total_tokens': 0} elapsed_seconds= 0.0032
+offline/Advanced provider_usage= {'input_tokens': 0, 'output_tokens': 0, 'total_tokens': 0} elapsed_seconds= 0.0345
+live/Baseline provider_usage= {'input_tokens': 918, 'output_tokens': 217, 'total_tokens': 1135} elapsed_seconds= 5.0275
+live/Advanced provider_usage= {'input_tokens': 1264, 'output_tokens': 116, 'total_tokens': 1380} elapsed_seconds= 4.4715

@@ -1,0 +1,377 @@
+{
+  "provider": "custom",
+  "model": "memory-lab-qwen",
+  "scope": "Synthetic suite: 4 training turns and 2 fresh-thread recalls per agent/mode",
+  "estimator": "ceil(len(text.strip())/4); provider usage recorded separately",
+  "cost_note": "No price assumed. For local inference no hosted API charge; electricity/hardware not measured.",
+  "runs": [
+    {
+      "agent": "offline/Baseline",
+      "row": {
+        "agent_name": "offline/Baseline",
+        "agent_tokens_only": 332,
+        "prompt_tokens_processed": 416,
+        "recall_score": 0.0,
+        "response_quality": 0.0,
+        "memory_growth_bytes": 0,
+        "compactions": 0
+      },
+      "turns": [
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình tên là Thanh Vân. Mình đang sống ở Cần Thơ. Mình làm kỹ sư dữ liệu.",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 18,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0019
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình muốn bạn trả lời ngắn gọn, có ví dụ thực tế.",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 38,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0004
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình không còn ở Cần Thơ, giờ mình chuyển sang sống ở Quy Nhơn.",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 61,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0002
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. ",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 275,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0007
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:0",
+          "message": "Tên mình và nơi mình đang sống là gì?",
+          "response": "Mình chưa có thông tin đó trong ngữ cảnh hiện tại.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 10,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:1",
+          "message": "Hiện tại mình làm nghề gì và style trả lời mình thích?",
+          "response": "Mình chưa có thông tin đó trong ngữ cảnh hiện tại.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 14,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0
+        }
+      ],
+      "provider_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0
+      },
+      "elapsed_seconds": 0.0032
+    },
+    {
+      "agent": "offline/Advanced",
+      "row": {
+        "agent_name": "offline/Advanced",
+        "agent_tokens_only": 340,
+        "prompt_tokens_processed": 610,
+        "recall_score": 1.0,
+        "response_quality": 5.0,
+        "memory_growth_bytes": 148,
+        "compactions": 2
+      },
+      "turns": [
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình tên là Thanh Vân. Mình đang sống ở Cần Thơ. Mình làm kỹ sư dữ liệu.",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 38,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0113
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình muốn bạn trả lời ngắn gọn, có ví dụ thực tế.",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 70,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0101
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình không còn ở Cần Thơ, giờ mình chuyển sang sống ở Quy Nhơn.",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 93,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0084
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. ",
+          "response": "Mình đã tiếp nhận thông tin.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 321,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0023
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:0",
+          "message": "Tên mình và nơi mình đang sống là gì?",
+          "response": "Tên: Thanh Vân; Nơi ở hiện tại: Quy Nhơn.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 42,
+          "provider_usage": null,
+          "elapsed_seconds": 0.001
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:1",
+          "message": "Hiện tại mình làm nghề gì và style trả lời mình thích?",
+          "response": "Nghề nghiệp hiện tại: kỹ sư dữ liệu; Style trả lời mong muốn: ngắn gọn, có ví dụ thực tế.",
+          "mode": "offline",
+          "estimated_prompt_tokens": 46,
+          "provider_usage": null,
+          "elapsed_seconds": 0.0014
+        }
+      ],
+      "provider_usage": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0
+      },
+      "elapsed_seconds": 0.0345
+    },
+    {
+      "agent": "live/Baseline",
+      "row": {
+        "agent_name": "live/Baseline",
+        "agent_tokens_only": 483,
+        "prompt_tokens_processed": 608,
+        "recall_score": 0.0,
+        "response_quality": 0.0,
+        "memory_growth_bytes": 0,
+        "compactions": 0
+      },
+      "turns": [
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình tên là Thanh Vân. Mình đang sống ở Cần Thơ. Mình làm kỹ sư dữ liệu.",
+          "response": "Xin chào Thanh Vân! Tôi có thể giúp gì cho bạn? Tôi có thể giúp bạn với việc viết văn bản, giải quyết vấn đề về kỹ thuật, hoặc thậm chí là tư vấn về các vấn đề liên quan đến việc sống và làm việc ở Cần Thơ. Bạn có bất kỳ câu hỏi nào cần tôi giúp đỡ không?",
+          "mode": "live",
+          "estimated_prompt_tokens": 18,
+          "provider_usage": {
+            "input_tokens": 54,
+            "output_tokens": 72,
+            "total_tokens": 126
+          },
+          "elapsed_seconds": 1.4949
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình muốn bạn trả lời ngắn gọn, có ví dụ thực tế.",
+          "response": "Xin lỗi, nhưng tôi không thể thực hiện yêu cầu của bạn.",
+          "mode": "live",
+          "estimated_prompt_tokens": 95,
+          "provider_usage": {
+            "input_tokens": 150,
+            "output_tokens": 16,
+            "total_tokens": 166
+          },
+          "elapsed_seconds": 0.373
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình không còn ở Cần Thơ, giờ mình chuyển sang sống ở Quy Nhơn.",
+          "response": "Xin lỗi, nhưng tôi không thể thực hiện yêu cầu của bạn.",
+          "mode": "live",
+          "estimated_prompt_tokens": 125,
+          "provider_usage": {
+            "input_tokens": 195,
+            "output_tokens": 16,
+            "total_tokens": 211
+          },
+          "elapsed_seconds": 0.376
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. ",
+          "response": "Tôi không thể thực hiện yêu cầu của bạn.",
+          "mode": "live",
+          "estimated_prompt_tokens": 346,
+          "provider_usage": {
+            "input_tokens": 437,
+            "output_tokens": 11,
+            "total_tokens": 448
+          },
+          "elapsed_seconds": 0.9532
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:0",
+          "message": "Tên mình và nơi mình đang sống là gì?",
+          "response": "Tôi là Qwen, một mô hình ngôn ngữ lớn được tạo ra bởi Alibaba Cloud. Tôi không có tên hoặc nơi sống riêng.",
+          "mode": "live",
+          "estimated_prompt_tokens": 10,
+          "provider_usage": {
+            "input_tokens": 39,
+            "output_tokens": 28,
+            "total_tokens": 67
+          },
+          "elapsed_seconds": 0.5292
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:1",
+          "message": "Hiện tại mình làm nghề gì và style trả lời mình thích?",
+          "response": "Tôi là Qwen, một mô hình ngôn ngữ lớn được tạo ra bởi Alibaba Cloud. Tôi không có nghề nghiệp cụ thể hoặc style riêng. Tôi là một trợ lý AI được thiết kế để giúp người dùng giải quyết các vấn đề thông qua câu hỏi và phản hồi từ người dùng. Tôi không có khả năng tạo ra nội dung văn hóa hay style riêng.",
+          "mode": "live",
+          "estimated_prompt_tokens": 14,
+          "provider_usage": {
+            "input_tokens": 43,
+            "output_tokens": 74,
+            "total_tokens": 117
+          },
+          "elapsed_seconds": 1.3012
+        }
+      ],
+      "provider_usage": {
+        "input_tokens": 918,
+        "output_tokens": 217,
+        "total_tokens": 1135
+      },
+      "elapsed_seconds": 5.0275
+    },
+    {
+      "agent": "live/Advanced",
+      "row": {
+        "agent_name": "live/Advanced",
+        "agent_tokens_only": 380,
+        "prompt_tokens_processed": 1009,
+        "recall_score": 0.5,
+        "response_quality": 2.5,
+        "memory_growth_bytes": 148,
+        "compactions": 2
+      },
+      "turns": [
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình tên là Thanh Vân. Mình đang sống ở Cần Thơ. Mình làm kỹ sư dữ liệu.",
+          "response": "Tôi có thông tin đầy đủ để giúp bạn. Bạn muốn tôi giúp gì?",
+          "mode": "live",
+          "estimated_prompt_tokens": 100,
+          "provider_usage": {
+            "input_tokens": 131,
+            "output_tokens": 17,
+            "total_tokens": 148
+          },
+          "elapsed_seconds": 0.6841
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình muốn bạn trả lời ngắn gọn, có ví dụ thực tế.",
+          "response": "Tôi rất vui lòng giúp đỡ bạn. Bạn muốn tôi giúp gì?",
+          "mode": "live",
+          "estimated_prompt_tokens": 140,
+          "provider_usage": {
+            "input_tokens": 185,
+            "output_tokens": 16,
+            "total_tokens": 201
+          },
+          "elapsed_seconds": 0.6028
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Mình không còn ở Cần Thơ, giờ mình chuyển sang sống ở Quy Nhơn.",
+          "response": "Tôi rất vui lòng giúp đỡ bạn. Bạn muốn tôi giúp gì?",
+          "mode": "live",
+          "estimated_prompt_tokens": 169,
+          "provider_usage": {
+            "input_tokens": 231,
+            "output_tokens": 16,
+            "total_tokens": 247
+          },
+          "elapsed_seconds": 0.7672
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "train:0",
+          "message": "Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. Thông tin kỹ thuật dùng để kiểm tra nén lịch sử và chi phí ngữ cảnh. ",
+          "response": "Tôi có thể giúp bạn tìm hiểu thông tin kỹ thuật về việc kiểm tra nén lịch sử và chi phí ngữ cảnh.",
+          "mode": "live",
+          "estimated_prompt_tokens": 388,
+          "provider_usage": {
+            "input_tokens": 453,
+            "output_tokens": 26,
+            "total_tokens": 479
+          },
+          "elapsed_seconds": 1.5809
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:0",
+          "message": "Tên mình và nơi mình đang sống là gì?",
+          "response": "Tên mình là Thanh Vân, và nơi mình đang sống là Quy Nhơn.",
+          "mode": "live",
+          "estimated_prompt_tokens": 104,
+          "provider_usage": {
+            "input_tokens": 130,
+            "output_tokens": 19,
+            "total_tokens": 149
+          },
+          "elapsed_seconds": 0.3842
+        },
+        {
+          "user_id": "synthetic-demo",
+          "thread_id": "recall:0:1",
+          "message": "Hiện tại mình làm nghề gì và style trả lời mình thích?",
+          "response": "Tôi là trợ lý có bộ nhớ, không có nghề nghiệp cụ thể hoặc style trả lời mình thích.",
+          "mode": "live",
+          "estimated_prompt_tokens": 108,
+          "provider_usage": {
+            "input_tokens": 134,
+            "output_tokens": 22,
+            "total_tokens": 156
+          },
+          "elapsed_seconds": 0.4523
+        }
+      ],
+      "provider_usage": {
+        "input_tokens": 1264,
+        "output_tokens": 116,
+        "total_tokens": 1380
+      },
+      "elapsed_seconds": 4.4715
+    }
+  ]
+}

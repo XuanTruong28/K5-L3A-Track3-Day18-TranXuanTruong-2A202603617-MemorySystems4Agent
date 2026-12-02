@@ -1,0 +1,7 @@
+B1: threshold=0.7, tentative=0.55; accepted: []
+B1: threshold=0.7, assertion=0.95; accepted: ['location']
+B1: threshold=0.5, tentative=0.55; persisted: {'location': 'Quy Nhơn'}
+B2: before: {'name': 'Thảo Vy', 'location': 'Quy Nhơn', 'profession': 'giáo viên'}
+B2: dry-run plan: {'location': 0.125} profile unchanged: True
+B2: apply + restart: {'name': 'Thảo Vy', 'profession': 'giáo viên'}
+B3: real LLM evidence recorded separately in live-benchmark.json, 12 local provider requests.

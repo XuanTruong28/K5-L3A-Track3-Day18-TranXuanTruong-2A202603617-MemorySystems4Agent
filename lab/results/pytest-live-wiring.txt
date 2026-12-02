@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-8.4.2, pluggy-1.7.0 -- D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\state\submission-worktree
+configfile: lab\config\pytest.ini
+collecting ... collected 16 items / 11 deselected / 5 selected
+
+lab/tests/student/test_bonus.py::test_live_provider_wiring_and_force_offline[agent_baseline-BaselineAgent] PASSED [ 20%]
+lab/tests/student/test_bonus.py::test_live_provider_wiring_and_force_offline[agent_advanced-AdvancedAgent] PASSED [ 40%]
+lab/tests/student/test_bonus.py::test_live_comparison_requires_explicit_live_configuration PASSED [ 60%]
+lab/tests/student/test_bonus.py::test_empty_live_response_is_not_replaced_with_offline_answer[BaselineAgent] PASSED [ 80%]
+lab/tests/student/test_bonus.py::test_empty_live_response_is_not_replaced_with_offline_answer[AdvancedAgent] PASSED [100%]
+
+====================== 5 passed, 11 deselected in 0.09s =======================

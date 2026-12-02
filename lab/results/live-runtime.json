@@ -1,0 +1,40 @@
+{
+  "server_release": "b12921",
+  "server_archive_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12921/llama-b12921-bin-win-cpu-x64.zip",
+  "server_archive_sha256": "808655544475b6902463826516d6a7095e1c6f5cf10f13407dc73396006a5687",
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "model_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "model_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "code_commit": "57640f0bbd2ee4bedc29fdbaf7b1ddcf83b29941",
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sdk": {
+    "langchain-openai": "1.8.5",
+    "langchain-core": "1.8.5",
+    "openai": "3.62.2",
+    "httpx": "0.29.0"
+  },
+  "endpoint": "http://127.0.0.1:18081/v1",
+  "host": "127.0.0.1",
+  "cpu_threads": 4,
+  "context_tokens": 4096,
+  "parallel_slots": 1,
+  "max_output_tokens_per_call": 160,
+  "temperature": 0,
+  "real_provider_calls": 12,
+  "hosted_api_charge_usd": 0,
+  "electricity_hardware_cost": "not measured",
+  "data": "synthetic only",
+  "network": "model downloads from publisher; inference endpoint loopback only",
+  "initial_trace_note": "live-initial.json/txt preserve the earlier 50%-recall run before the user-pronoun prompt fix; this historical trace predates code_commit.",
+  "exit_code": 0,
+  "provider_usage_verified_all_live_turns": true,
+  "server_stopped_after_validation": true,
+  "source_sha256": {
+    "lab/src/memory_store.py": "f89cd349151a893070ce62c532f7b9cde01a66528616ca458d0d1f6bf7eee17b",
+    "lab/src/agent_baseline.py": "f520558280a5fe21bd5aef1bf01c92ede66be5bbc85d421dabf161c6b4429189",
+    "lab/src/agent_advanced.py": "420cd5b9a9e25998065660e8031e1b35a8317e8f079cf150e19ec40d8f1fc8a4",
+    "lab/src/benchmark.py": "d0c56a34c1dfef7e5fa55a7db6e15f7e297ad9f3299d2a7f6c25a8e61826c83f"
+  }
+}

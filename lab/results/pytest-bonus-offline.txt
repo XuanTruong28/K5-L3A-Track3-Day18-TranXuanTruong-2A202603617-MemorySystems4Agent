@@ -1,0 +1,20 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-8.4.2, pluggy-1.7.0 -- D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\state\submission-worktree
+configfile: lab\config\pytest.ini
+collecting ... collected 16 items / 5 deselected / 11 selected
+
+lab/tests/student/test_bonus.py::test_confidence_low_high_threshold_and_restart PASSED [  9%]
+lab/tests/student/test_bonus.py::test_confidence_zero_still_rejects_questions_jokes_and_hypotheses PASSED [ 18%]
+lab/tests/student/test_bonus.py::test_decay_preview_apply_restart_and_no_resurrection PASSED [ 27%]
+lab/tests/student/test_bonus.py::test_decay_recent_confirmation_keeps_fact_and_other_user PASSED [ 36%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs0] PASSED [ 45%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs1] PASSED [ 54%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs2] PASSED [ 63%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs3] PASSED [ 72%]
+lab/tests/student/test_bonus.py::test_confidence_threshold_boundary_persists_across_restart[0.95-True] PASSED [ 81%]
+lab/tests/student/test_bonus.py::test_confidence_threshold_boundary_persists_across_restart[0.951-False] PASSED [ 90%]
+lab/tests/student/test_bonus.py::test_decay_boundary_manual_notes_and_reconfirmation PASSED [100%]
+
+====================== 11 passed, 5 deselected in 0.16s =======================

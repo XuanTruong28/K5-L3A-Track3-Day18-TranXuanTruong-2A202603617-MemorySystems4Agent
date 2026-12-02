@@ -1,0 +1,145 @@
+$ python lab/tools/check_frozen.py
+FROZEN OK: 39/39 protected files match.
+Exit code: 0
+
+$ python lab/tools/test_lab.py --smoke -q
+....................                                                     [100%]
+20 passed in 0.91s
+Exit code: 0
+
+$ python lab/tools/test_lab.py lab/tests/autograder -q
+...........................                                              [100%]
+27 passed in 0.51s
+Exit code: 0
+
+$ python lab/tools/test_lab.py lab/tests/student -q
+................................................                         [100%]
+48 passed in 0.65s
+Exit code: 0
+
+$ python lab/tools/test_lab.py lab/tests/student/test_regressions.py -q
+............................                                             [100%]
+28 passed in 0.21s
+Exit code: 0
+
+$ python lab/tools/test_lab.py lab/tests/student/test_bonus.py -k confidence or decay -v
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-8.4.2, pluggy-1.7.0 -- D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\state\submission-worktree
+configfile: lab\config\pytest.ini
+collecting ... collected 16 items / 5 deselected / 11 selected
+
+lab/tests/student/test_bonus.py::test_confidence_low_high_threshold_and_restart PASSED [  9%]
+lab/tests/student/test_bonus.py::test_confidence_zero_still_rejects_questions_jokes_and_hypotheses PASSED [ 18%]
+lab/tests/student/test_bonus.py::test_decay_preview_apply_restart_and_no_resurrection PASSED [ 27%]
+lab/tests/student/test_bonus.py::test_decay_recent_confirmation_keeps_fact_and_other_user PASSED [ 36%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs0] PASSED [ 45%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs1] PASSED [ 54%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs2] PASSED [ 63%]
+lab/tests/student/test_bonus.py::test_invalid_decay_is_rejected_without_writing[kwargs3] PASSED [ 72%]
+lab/tests/student/test_bonus.py::test_confidence_threshold_boundary_persists_across_restart[0.95-True] PASSED [ 81%]
+lab/tests/student/test_bonus.py::test_confidence_threshold_boundary_persists_across_restart[0.951-False] PASSED [ 90%]
+lab/tests/student/test_bonus.py::test_decay_boundary_manual_notes_and_reconfirmation PASSED [100%]
+
+====================== 11 passed, 5 deselected in 0.16s =======================
+Exit code: 0
+
+$ python lab/tools/test_lab.py lab/tests/student/test_bonus.py -k live -v
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-8.4.2, pluggy-1.7.0 -- D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\LAB AI\lab18\K5-L3A-Track3-Day18-TranXuanTruong-2A202603617-MemorySystems4Agent\state\submission-worktree
+configfile: lab\config\pytest.ini
+collecting ... collected 16 items / 11 deselected / 5 selected
+
+lab/tests/student/test_bonus.py::test_live_provider_wiring_and_force_offline[agent_baseline-BaselineAgent] PASSED [ 20%]
+lab/tests/student/test_bonus.py::test_live_provider_wiring_and_force_offline[agent_advanced-AdvancedAgent] PASSED [ 40%]
+lab/tests/student/test_bonus.py::test_live_comparison_requires_explicit_live_configuration PASSED [ 60%]
+lab/tests/student/test_bonus.py::test_empty_live_response_is_not_replaced_with_offline_answer[BaselineAgent] PASSED [ 80%]
+lab/tests/student/test_bonus.py::test_empty_live_response_is_not_replaced_with_offline_answer[AdvancedAgent] PASSED [100%]
+
+====================== 5 passed, 11 deselected in 0.09s =======================
+Exit code: 0
+
+$ python lab/tools/test_lab.py -q
+........................................................................ [ 75%]
+.......................                                                  [100%]
+95 passed in 1.89s
+Exit code: 0
+
+$ python lab/src/benchmark.py
+Standard benchmark
+Conversations: 10; training turns: 101; recall questions: 14
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2649 |                     11850 |                 0.0000 |             0.0000 |                       0 |             0 |
+| Advanced |                2851 |                     18841 |                 1.0000 |             5.0000 |                     332 |             0 |
+
+Long-context stress benchmark
+Conversations: 1; training turns: 16; recall questions: 3
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2604 |                     21640 |                 0.0000 |             0.0000 |                       0 |             0 |
+| Advanced |                2659 |                      8640 |                 1.0000 |             5.0000 |                     283 |            13 |
+
+Exit code: 0
+
+$ python lab/src/benchmark.py
+Standard benchmark
+Conversations: 10; training turns: 101; recall questions: 14
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2649 |                     11850 |                 0.0000 |             0.0000 |                       0 |             0 |
+| Advanced |                2851 |                     18841 |                 1.0000 |             5.0000 |                     332 |             0 |
+
+Long-context stress benchmark
+Conversations: 1; training turns: 16; recall questions: 3
+| Agent    |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline |                2604 |                     21640 |                 0.0000 |             0.0000 |                       0 |             0 |
+| Advanced |                2659 |                      8640 |                 1.0000 |             5.0000 |                     283 |            13 |
+
+Exit code: 0
+
+$ python -m pip check
+No broken requirements found.
+Exit code: 0
+
+$ python lab/src/benchmark.py --live --output lab/results/live-benchmark.json
+offline/Baseline: turn 1 completed
+offline/Baseline: turn 2 completed
+offline/Baseline: turn 3 completed
+offline/Baseline: turn 4 completed
+offline/Baseline: turn 5 completed
+offline/Baseline: turn 6 completed
+offline/Advanced: turn 1 completed
+offline/Advanced: turn 2 completed
+offline/Advanced: turn 3 completed
+offline/Advanced: turn 4 completed
+offline/Advanced: turn 5 completed
+offline/Advanced: turn 6 completed
+live/Baseline: turn 1 completed
+live/Baseline: turn 2 completed
+live/Baseline: turn 3 completed
+live/Baseline: turn 4 completed
+live/Baseline: turn 5 completed
+live/Baseline: turn 6 completed
+live/Advanced: turn 1 completed
+live/Advanced: turn 2 completed
+live/Advanced: turn 3 completed
+live/Advanced: turn 4 completed
+live/Advanced: turn 5 completed
+live/Advanced: turn 6 completed
+Synthetic offline/live comparison (not the two mandatory offline suites)
+| Agent            |   Agent tokens only |   Prompt tokens processed |   Cross-session recall |   Response quality |   Memory growth (bytes) |   Compactions |
+|------------------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| offline/Baseline |                 332 |                       416 |                 0.0000 |             0.0000 |                       0 |             0 |
+| offline/Advanced |                 340 |                       610 |                 1.0000 |             5.0000 |                     148 |             2 |
+| live/Baseline    |                 483 |                       608 |                 0.0000 |             0.0000 |                       0 |             0 |
+| live/Advanced    |                 385 |                      1254 |                 1.0000 |             5.0000 |                     148 |             2 |
+offline/Baseline provider_usage= {'input_tokens': 0, 'output_tokens': 0, 'total_tokens': 0} elapsed_seconds= 0.0037
+offline/Advanced provider_usage= {'input_tokens': 0, 'output_tokens': 0, 'total_tokens': 0} elapsed_seconds= 0.0262
+live/Baseline provider_usage= {'input_tokens': 918, 'output_tokens': 217, 'total_tokens': 1135} elapsed_seconds= 6.0633
+live/Advanced provider_usage= {'input_tokens': 1417, 'output_tokens': 140, 'total_tokens': 1557} elapsed_seconds= 6.1757
+Exit code: 0
